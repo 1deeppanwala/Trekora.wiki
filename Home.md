@@ -1,12 +1,12 @@
 Welcome to the Trekora wiki!
 # Project Overview
+Trekora is a mobile travel planning app designed to help users seamlessly organize their trips. From discovering destinations to booking flights and accommodations, Trekora aims to simplify travel planning by offering personalized recommendations, itinerary management, and essential travel tools—all in one place. Our app provides a streamlined experience to make trip planning easier and more enjoyable.
+### Project vision
 Trekora aims to revolutionize the way people plan and experience travel by offering a comprehensive, AI-driven platform that caters to every aspect of a traveler’s journey. Beyond just organizing trips, Trekora will empower users with smart, personalized suggestions for destinations, activities, dining, and accommodations based on preferences, budget, and even past travel history. Imagine an app that not only helps you book flights and hotels but also understands your unique travel style—whether you're a luxury traveler or a backpacker, Trekora will adapt to you.
 
 Trekora will provide real-time updates, including weather forecasts, local events, and dynamic itinerary adjustments based on traffic, flight delays, or sudden changes in plans. The app will integrate augmented reality (AR) features to offer interactive tours of landmarks, while also providing language translation, currency conversion, and even recommendations for local cuisine based on dietary preferences.
 
 Further down the road, Trekora could include community features, allowing travelers to connect with locals, share their itineraries, and even discover new friends based on overlapping travel plans. The vision is to make Trekora the ultimate travel companion that grows and evolves with each user, ensuring every trip is better than the last
-### Project vision
-The goal of Trekora is to be a comprehensive travel assistant, integrating various travel services into a unified platform. Whether users are seeking inspiration for their next destination, managing their itinerary, or booking accommodations and transportation, Trekora aims to be a reliable and intuitive tool that makes travel stress-free. The app will deliver personalized travel suggestions based on user preferences and needs, offering end-to-end travel planning from the comfort of a single app.
 ### Project Scope
 While the vision is broad and ambitious, the scope for this semester will focus on delivering a functional minimum viable product (MVP) with these core features:
 
