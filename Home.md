@@ -21,12 +21,12 @@ Notifications and reminders: Timely alerts for upcoming travel dates, tasks, and
 - UX Designer: Purvesh Kapadiya
 - Requirements Engineer: Hitesh Naval
 ## Project Risks
-Third-party API integration: Potential difficulties or delays in integrating external booking services (flights, hotels).
-Scope creep: Risk of trying to incorporate too many features, leading to a lack of focus and incomplete functionality.
-Time constraints: Limited time to implement and test all the proposed features, especially the integrations.
-User experience challenges: Ensuring the app is easy to use for a wide range of users with varying technical skills.
+-Third-party API integration: Potential difficulties or delays in integrating external booking services (flights, hotels).
+-Scope creep: Risk of trying to incorporate too many features, leading to a lack of focus and incomplete functionality.
+-Time constraints: Limited time to implement and test all the proposed features, especially the integrations.
+-User experience challenges: Ensuring the app is easy to use for a wide range of users with varying technical skills.
 ## Assumptions
-The app requires a stable internet connection for all essential functions.
-Users will primarily be planning leisure or personal travel.
-Third-party APIs for bookings (hotels, flights) will be accessible and functioning as expected.
-Users will value both travel suggestions and the ability to personalize their itinerary based on preferences.
+-The app requires a stable internet connection for all essential functions.
+-Users will primarily be planning leisure or personal travel.
+-Third-party APIs for bookings (hotels, flights) will be accessible and functioning as expected.
+-Users will value both travel suggestions and the ability to personalize their itinerary based on preferences.
