@@ -1,5 +1,6 @@
 ### Trekora
 * [Project Overview](../wiki)
+* [Project Board](../wiki)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
