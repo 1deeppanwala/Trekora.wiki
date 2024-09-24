@@ -1,6 +1,6 @@
-**### Type of Application:** Trekora is a cross-platform mobile app that helps users plan and manage their travel itineraries. It integrates multiple travel-related services such as destination search, itinerary management, and booking functionality.
+# **### Type of Application:** Trekora is a cross-platform mobile app that helps users plan and manage their travel itineraries. It integrates multiple travel-related services such as destination search, itinerary management, and booking functionality.
 
-**### Architecture Style:** Microservices architecture for scalability, maintainability, and the potential to integrate multiple third-party APIs (flights, hotels, etc.).
+# **### Architecture Style:** Microservices architecture for scalability, maintainability, and the potential to integrate multiple third-party APIs (flights, hotels, etc.).
 
 **### Hosting & Infrastructure:** The app will be hosted on cloud services such as AWS (Amazon Web Services) or Google Cloud Platform (GCP) for scalability and reliability. The mobile app will communicate with back-end services via APIs, likely using a RESTful architecture.
 
