@@ -7,7 +7,7 @@
 * The Back-End Services interact with the Database to perform data operations.
 * The Back-End Services also call upon Third-Party APIs to fetch necessary data (e.g., flight info, maps).
 
-![image](https://github.com/user-attachments/assets/744aeadc-697f-4af8-ae09-76ea134f14db)
+![image](https://github.com/user-attachments/assets/a8de9e91-bbe0-4529-9e7a-66a90295b969)
 
 # Interactions:
 
