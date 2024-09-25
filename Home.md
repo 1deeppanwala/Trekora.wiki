@@ -8,14 +8,14 @@ In future iterations, Trekora will include real-time updates such as weather, tr
 
 The ultimate vision is for Trekora to develop into a community platform, connecting users with locals, allowing itinerary sharing, and discovering fellow travelers with similar plans. This would position Trekora as the go-to tool for personalized and enriching travel experiences.
 ### Project Scope
-User Registration and Login: Secure authentication using email or social media.
-Destination Search and Suggestions: Users can search for destinations with filters (location, budget, etc.).
-Basic Itinerary Creation: Create and manage simple itineraries with destinations and activities.
-Booking Integration (Limited): Connect with one third-party booking service for flights or hotels.
-Map-Based Navigation: Visualize planned destinations on a basic map.
-Notifications and Reminders: Alerts for upcoming trips and tasks.
-User Preferences: Set preferences for trip type and budget.
-Cross-Platform Support: Available on both Android and iOS using a cross-platform framework (e.g., React Native).
+* User Registration and Login: Secure authentication using email or social media.
+* Destination Search and Suggestions: Users can search for destinations with filters (location, budget, etc.).
+* Basic Itinerary Creation: Create and manage simple itineraries with destinations and activities.
+* Booking Integration (Limited): Connect with one third-party booking service for flights or hotels.
+* Map-Based Navigation: Visualize planned destinations on a basic map.
+* Notifications and Reminders: Alerts for upcoming trips and tasks.
+* User Preferences: Set preferences for trip type and budget.
+* Cross-Platform Support: Available on both Android and iOS using a cross-platform framework (e.g., React Native).
 ## Roles
 - Project Lead: Deep Chandreshkumar Panwala
 - Project Manager: Pavan Rohith Midimilla
