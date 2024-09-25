@@ -1,6 +1,6 @@
 ### Trekora
 * [Project Overview](../wiki)
-* [Project Board](../wiki)
+* [Project Board](https://github.com/users/1deeppanwala/projects/1/views/2)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
