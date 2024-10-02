@@ -8,6 +8,7 @@
 * The Back-End Services also call upon Third-Party APIs to fetch necessary data (e.g., flight info, maps).
 
 ![image](https://github.com/user-attachments/assets/a8de9e91-bbe0-4529-9e7a-66a90295b969)
+![695 arc1](https://github.com/user-attachments/assets/04b3a34f-b904-4d71-bb1f-078663f691ef)
 
 # Interactions:
 
@@ -16,4 +17,5 @@
 * The Mobile App interacts with the Itinerary Service to create or update travel itineraries.
 * Each service interacts with the Database to read and write relevant data, ensuring all user information and bookings are securely stored.
 
+![image](https://github.com/user-attachments/assets/30701066-556b-4f2f-acd4-356299da9682)
 
