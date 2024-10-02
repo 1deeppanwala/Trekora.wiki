@@ -8,7 +8,8 @@
 # Destination Search Screen
 ![Screenshot 2024-10-01 161859](https://github.com/user-attachments/assets/b70730a2-035e-429d-ace8-6b345a214af6)
 # Search Screen
-![Screenshot 2024-10-01 161747](https://github.com/user-attachments/assets/1511969f-5006-49c3-b60f-67af9791ef4d)# Itinerary Creation Screen
+![Screenshot 2024-10-01 161747](https://github.com/user-attachments/assets/1511969f-5006-49c3-b60f-67af9791ef4d)
+# Itinerary Creation Screen
 ![Screenshot 2024-10-01 161921](https://github.com/user-attachments/assets/86993ad1-9afe-4608-90fe-b06b08b3e967)
 # Notifications Screen
 ![Screenshot 2024-10-01 161720](https://github.com/user-attachments/assets/eab4aaff-4d71-4bda-969b-ef4c7d12d8ca)
