@@ -1,4 +1,4 @@
-![Screenshot 2024-10-01 155946](https://github.com/user-attachments/assets/d3e18ac3-6f5e-4e4d-86fd-7f321415d4a2)
+![Screenshot 2024-10-02 122449](https://github.com/user-attachments/assets/816e2a2a-658c-4fa2-a586-fe05e26548b4)
 # Login Screen
 ![Screenshot 2024-10-01 161805](https://github.com/user-attachments/assets/711324bb-e597-4fe6-afec-0d9a9be7f11c)
 # User Registration screen
