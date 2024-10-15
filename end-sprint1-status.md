@@ -1,0 +1,19 @@
+<html>
+<body>
+<!--StartFragment--><h3>End of Sprint 1</h3><h3>Date: 10/20/2024</h3><h2>Major Project Feature Summary:</h2><p><strong>Major Project Feature % completed to date</strong></p>
+
+* User Registration and Login | :green_circle: | 100%
+* Destination Search with Suggestions | :yellow_circle: | 60%
+* Itinerary Creation Feature | :yellow_circle: | 50%
+* Third-Party Booking Integration | :red_circle: | 0%
+* Map-based Navigation | :red_circle: | 0%
+* Notifications and Reminders | :red_circle: | 0%
+
+<h2>Current Project Status: AMBER</h2><p>The project is progressing, but there are a few challenges that have put us slightly behind schedule. While the User Registration and Login feature was completed successfully, the Destination Search and Itinerary Creation are taking longer than anticipated due to complexity with integrating APIs for search and saving itineraries. Additionally, we have not yet started work on third-party booking integration, which is planned for future sprints. Overall, we believe that with additional focus in the next sprint, we will be back on track.</p><h2>Team Goals for the upcoming week:</h2><ul><li>Complete the Destination Search with Suggestions by finalizing the API integration for location and filter-based searches.</li><li>Make significant progress on the Itinerary Creation feature, focusing on the UI and saving itinerary data.</li><li>Begin groundwork for integrating third-party booking services in Sprint 2.</li><li>Start preliminary research and planning for map-based navigation and notifications.</li></ul><h2>Individual Team Member Status:</h2><ul><li><p><strong>[User]</strong>: Completed work on the User Registration and Login feature, focusing on implementing OAuth2 and session management.
+<strong>This coming week</strong>: Begin work on refining the Itinerary Creation feature and assist with Destination Search integration.</p></li><li><p><strong>Pavan Rohith Midimilla</strong>: Worked on testing the User Registration feature and started basic tests for Destination Search.
+<strong>This coming week</strong>: Complete testing for Destination Search and assist with initial tests for the Itinerary Creation feature.</p></li><li><p><strong>Nanda Eswar Vimal Boppudi</strong>: Built initial framework for the Destination Search feature, including API integration for filtering based on budget and trip type.
+<strong>This coming week</strong>: Complete API integration for search suggestions and improve response time.</p></li><li><p><strong>Hitesh Naval</strong>: Worked on creating the Itinerary Creation UI and functionality, but encountered issues with managing day-wise activities.
+<strong>This coming week</strong>: Refine UI for itinerary and resolve data-saving issues.</p></li><li><p><strong>Purvesh Kapadiya</strong>: Provided initial UX design feedback on both the User Registration and Destination Search screens. Worked on creating wireframes for upcoming screens.
+<strong>This coming week</strong>: Focus on improving UI/UX for the itinerary creation and third-party booking integration.</p></li></ul><h2>Team activities:</h2><ul><li>Sprint planning meeting 10/10/2024: All members attended. Discussed tasks for the upcoming week and set priorities for Sprint 1 objectives.</li><li>Pair programming sessions for User Registration: [User] &amp; Nanda, 10/12/2024 and 10/14/2024.</li><li>Daily stand-up meetings via Slack: All members participated.</li></ul><h2>Team Project Decisions:</h2><ul><li>Decided to push the integration of third-party booking services to Sprint 2 to allow more time to complete current Sprint 1 objectives.</li><li>Agreed to prioritize improving the performance of the Destination Search API to enhance user experience.</li></ul><h2>Other Comments:</h2><p>No other comments.</p><!--EndFragment-->
+</body>
+</html>
