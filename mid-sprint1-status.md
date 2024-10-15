@@ -1,8 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h3>Mid of Sprint 1</h3><h3>Date: 10/15/2024</h3><h2>Major Project Feature Summary:</h2><p><strong>Major Project Feature % completed to date</strong></p>
-Feature | Status | Completion Percentage
--- | -- | --
+Feature| Status | Completion Percentage
 User Registration and Login | :yellow_circle: | 70%
 Destination Search with Suggestions | :yellow_circle: | 50%
 Itinerary Creation Feature | :yellow_circle: | 30%
