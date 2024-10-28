@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h3>End of Sprint 2</h3><h3>Date: 11/3/2024</h3><h2>Major Project Feature Summary:</h2><p><strong>Major Project Feature % Completed to Date</strong></p>
+<!--StartFragment--><h3>End of Sprint 2</h3><h3>Date: 9/20/2024</h3><h2>Major Project Feature Summary:</h2><p><strong>Major Project Feature % Completed to Date</strong></p>
 UI for Setting and Managing Reminders | :green_circle: | 100%
 Push Notification Integration (Firebase Cloud Messaging) | :yellow_circle: | 75%
 Backend Logic for Reminder Scheduling | :green_circle: | 100%
