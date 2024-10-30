@@ -1,4 +1,4 @@
-# ****Ensure Cross-Platform Functionality
+# **Ensure Cross-Platform Functionality
 
 Goal: Verify that the app functions consistently across both Android and iOS platforms, ensuring UI compatibility and feature performance on both systems.
 Implement User Preferences Feature
