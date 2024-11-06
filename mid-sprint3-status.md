@@ -1,8 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1>Project Status Update</h1><h3>Mid of Sprint 3</h3><h3>Date: 11/3/2024</h3><h2>Major Project Feature Summary:</h2>
-Feature | Status | Completion Percentage
--- | -- | --
+<!--StartFragment--><h1>Project Status Update</h1><h3>Mid of Sprint 3</h3><h3>Date: 11/5/2024</h3><h2>Major Project Feature Summary:</h2>
 Ensure Cross-Platform Functionality | :yellow_circle: | 60%
 Implement User Preferences Feature | :yellow_circle: | 40%
 Platform-Specific Testing and Bug Resolution | :yellow_circle: | 30%
