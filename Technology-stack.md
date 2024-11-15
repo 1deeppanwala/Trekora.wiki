@@ -51,7 +51,7 @@ Docker: Ensures that all team members can run the application in a consistent en
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>AdventureLog: Embark, Explore, Remember</title>
+  <title>trekora: Embark, Explore, Remember</title>
   <link rel="stylesheet" href="styles.css"> <!-- Link to external CSS file for styling -->
   <script defer src="app.js"></script> <!-- External JS file (if needed) -->
 </head>
